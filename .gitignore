@@ -1,0 +1,16 @@
+# deps & build
+node_modules/
+.next/
+out/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+# PRIVATE — chat mentah, ZIP, hasil ekstraksi. Jangan pernah di-commit.
+private/
+*.zip
+*.vcf
+WhatsApp Chat*.txt

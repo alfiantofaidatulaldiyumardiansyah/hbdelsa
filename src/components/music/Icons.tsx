@@ -1,0 +1,12 @@
+const P = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": true } as const;
+export const IPlay = () => <svg {...P}><path d="M8 5.5v13l11-6.5z" /></svg>;
+export const IPause = () => <svg {...P}><path d="M7 5h4v14H7zM13 5h4v14h-4z" /></svg>;
+export const INext = () => <svg {...P}><path d="M6 5.5v13l9-6.5zM16 5h2.5v14H16z" /></svg>;
+export const IPrev = () => <svg {...P}><path d="M18 5.5v13L9 12zM5.5 5H8v14H5.5z" /></svg>;
+export const IShuffle = () => <svg {...P} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 7h3.5c3 0 4.5 10 7.5 10H21M3 17h3.5c1.4 0 2.4-1.6 3.3-3.6M14 7h7M18 4l3 3-3 3M18 14l3 3-3 3" /></svg>;
+export const IRepeat = ({ one }: { one?: boolean }) => <svg {...P} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 3l3 3-3 3M4 11V9a3 3 0 013-3h13M7 21l-3-3 3-3M20 13v2a3 3 0 01-3 3H4" />{one && <text x="12" y="15" fontSize="8" fill="currentColor" stroke="none" textAnchor="middle" fontWeight="700">1</text>}</svg>;
+export const IVol = () => <svg {...P}><path d="M4 9v6h4l5 4V5L8 9zM16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="currentColor" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>;
+export const IMute = () => <svg {...P}><path d="M4 9v6h4l5 4V5L8 9z" /><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" fill="none" /></svg>;
+export const IClose = () => <svg {...P} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M6 6l12 12M18 6L6 18" /></svg>;
+export const IList = () => <svg {...P} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 6h12M4 12h12M4 18h8M19 15v5M19 15l-3 1" /></svg>;
+export const IMenu = () => <svg {...P} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>;
